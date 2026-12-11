@@ -1,0 +1,201 @@
+{
+ "profile": {
+  "id": "c630c7e72023",
+  "name": "Rockville PAR 61",
+  "model": "Rockville",
+  "notes": "TBD",
+  "channels": [
+   {
+    "name": "Master dimmer",
+    "role": "Dimmer",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Overall brightness"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Red",
+    "role": "Red",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Red intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Green",
+    "role": "Green",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Green intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Blue",
+    "role": "Blue",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Blue intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "White",
+    "role": "White",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Overall brightness"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Amber",
+    "role": "Amber",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Amber intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "UV",
+    "role": "UV",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "UV intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Strobe",
+    "role": "Strobe",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 10,
+      "label": "Strobe off"
+     },
+     {
+      "lo": 11,
+      "hi": 255,
+      "label": "Set strobe speed"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Colour mode",
+    "role": "Mode / Program",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 9,
+      "label": "Manual (use Ch1-8)"
+     },
+     {
+      "lo": 10,
+      "hi": 50,
+      "label": "Static colors (use Ch10 to change)"
+     },
+     {
+      "lo": 51,
+      "hi": 100,
+      "label": "Colour jump"
+     },
+     {
+      "lo": 101,
+      "hi": 150,
+      "label": "Colour fade"
+     },
+     {
+      "lo": 151,
+      "hi": 200,
+      "label": "Color pulse"
+     },
+     {
+      "lo": 201,
+      "hi": 220,
+      "label": "Sound fade"
+     },
+     {
+      "lo": 221,
+      "hi": 240,
+      "label": "Sound strobe"
+     },
+     {
+      "lo": 241,
+      "hi": 255,
+      "label": "Sound pulse"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Mode speed",
+    "role": "Speed",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "slow \u2192 fast"
+     }
+    ],
+    "conditions": [
+     {
+      "when_channel": 9,
+      "lo": 10,
+      "hi": 50,
+      "meaning": "manual color change"
+     },
+     {
+      "when_channel": 9,
+      "lo": 51,
+      "hi": 100,
+      "meaning": "Color jump rate"
+     },
+     {
+      "when_channel": 9,
+      "lo": 101,
+      "hi": 150,
+      "meaning": "Color fade rate"
+     },
+     {
+      "when_channel": 9,
+      "lo": 151,
+      "hi": 200,
+      "meaning": "Color pulse rate"
+     },
+     {
+      "when_channel": 9,
+      "lo": 201,
+      "hi": 255,
+      "meaning": "Sound sensitive"
+     }
+    ]
+   }
+  ]
+ }
+}

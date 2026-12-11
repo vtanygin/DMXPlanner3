@@ -1,0 +1,58 @@
+{
+ "profile": {
+  "id": "5627ffc2cb7f",
+  "name": "Shehds 18x12W",
+  "model": "Shehds",
+  "notes": "",
+  "channels": [
+   {
+    "name": "Ch 1",
+    "role": "Red",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Red intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Ch 2",
+    "role": "Green",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Green intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Ch 3",
+    "role": "Blue",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "Blue intensity"
+     }
+    ],
+    "conditions": []
+   },
+   {
+    "name": "Ch 4",
+    "role": "White",
+    "ranges": [
+     {
+      "lo": 0,
+      "hi": 255,
+      "label": "White intensity"
+     }
+    ],
+    "conditions": []
+   }
+  ]
+ }
+}
